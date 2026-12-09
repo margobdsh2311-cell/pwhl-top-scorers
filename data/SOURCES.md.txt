@@ -1,0 +1,6 @@
+﻿# Data sources
+- Source: Elite Prospects, PWHL league stats, regular season, skaters only
+- Seasons: 2023-24, 2024-25, 2025-26
+- Collected: December 5, 2026, copied by hand into Google Sheets
+- Traded players: kept once with combined totals; team written as "Team A / Team B"
+- Removed: rows with no stats

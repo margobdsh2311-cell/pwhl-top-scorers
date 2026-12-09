@@ -1,0 +1,462 @@
+team,season,games_played,goals,assists,points,points_per_game,penalty_minutes,plus_minus,name,position,pos_group,traded
+Toronto Sceptres,2023-2024,24,20,7,27,1.13,4,11,Natalie Spooner,F,F,False
+Toronto Sceptres,2023-2024,24,11,12,23,0.96,14,6,Sarah Nurse,F,F,False
+Montréal Victoire,2023-2024,21,10,13,23,1.1,14,8,Marie-Philip Poulin,C,F,False
+New York Sirens,2023-2024,24,8,15,23,0.96,0,-8,Alex Carpenter,C,F,False
+New York Sirens,2023-2024,24,7,14,21,0.88,12,-6,Ella Shelton,D,D,False
+Ottawa Charge,2023-2024,24,9,11,20,0.83,4,1,Brianne Jenner,C,F,False
+Minnesota Frost,2023-2024,24,11,8,19,0.79,4,6,Grace Zumwinkle,F,F,False
+Toronto Sceptres,2023-2024,24,4,15,19,0.79,16,7,Emma Maltais,F,F,False
+Montréal Victoire,2023-2024,23,10,8,18,0.78,2,4,Laura Stacey,F,F,False
+Ottawa Charge,2023-2024,23,6,12,18,0.78,16,-2,Kateřina Mrázová,F/C,F,False
+Montréal Victoire,2023-2024,24,4,14,18,0.75,4,5,Erin Ambrose,D,D,False
+Ottawa Charge,2023-2024,24,10,7,17,0.71,8,-2,Daryl Watts,LW,F,False
+Minnesota Frost,2023-2024,24,6,10,16,0.67,6,12,Kendall Coyne Schofield,LW,F,False
+Montréal Victoire,2023-2024,24,5,11,16,0.67,4,3,Maureen Murphy,F,F,False
+Boston Fleet,2023-2024,24,5,11,16,0.67,6,7,Alina Müller,C,F,False
+Minnesota Frost,2023-2024,24,4,12,16,0.67,2,11,Kelly Pannek,F,F,False
+Ottawa Charge,2023-2024,24,4,11,15,0.63,10,2,Emily Clark,C,F,False
+Boston Fleet,2023-2024,24,4,11,15,0.63,12,9,Megan Keller,D,D,False
+Toronto Sceptres,2023-2024,23,7,7,14,0.61,8,6,Hannah Miller,F,F,False
+New York Sirens,2023-2024,24,7,7,14,0.58,10,-9,Jessie Eldridge,F,F,False
+New York Sirens,2023-2024,24,8,5,13,0.54,18,-9,Jade Downie-Landry,F,F,False
+New York Sirens,2023-2024,24,6,7,13,0.54,31,-15,Abby Roque,F,F,False
+New York Sirens,2023-2024,24,5,8,13,0.54,12,-12,Jaime Bourbonnais,D,D,False
+Minnesota Frost,2023-2024,19,4,9,13,0.68,8,5,Taylor Fox,C,F,False
+Minnesota Frost / Boston Fleet,2023-2024,26,4,9,13,0.5,8,15,Susanna Tapani,C/W,F,True
+Toronto Sceptres,2023-2024,24,3,10,13,0.54,12,0,Renata Fast,D,D,False
+Ottawa Charge,2023-2024,24,9,3,12,0.5,20,1,Gabbie Hughes,F,F,False
+Ottawa Charge,2023-2024,24,3,9,12,0.5,8,-2,Savannah Harmon,D,D,False
+Montréal Victoire / Ottawa Charge,2023-2024,23,2,10,12,0.52,37,-2,Tereza Vanišová,F,F,True
+Boston Fleet,2023-2024,24,6,5,11,0.46,6,8,Hilary Knight,RW,F,False
+Ottawa Charge / Boston Fleet,2023-2024,24,6,5,11,0.46,6,-1,Lexie Adzija,F,F,True
+Boston Fleet,2023-2024,24,3,8,11,0.46,8,0,Jamie Lee Rattray,F,F,False
+Ottawa Charge,2023-2024,24,5,5,10,0.42,2,2,Hayley Scamurra,F,F,False
+Boston Fleet,2023-2024,24,5,5,10,0.42,4,-4,Hannah Brandt,C,F,False
+Boston Fleet / Minnesota Frost,2023-2024,22,2,8,10,0.45,4,-1,Sophie Jaques,D,D,True
+Toronto Sceptres,2023-2024,23,1,9,10,0.43,6,8,Jocelyne Larocque,D,D,False
+Montréal Victoire,2023-2024,20,5,4,9,0.45,0,3,Claire Dalton,C/RW,F,False
+Montréal Victoire,2023-2024,23,4,5,9,0.39,8,-1,Kristin O'Neill,F,F,False
+Toronto Sceptres,2023-2024,24,3,6,9,0.38,16,4,Blayre Turnbull,F,F,False
+Toronto Sceptres,2023-2024,24,2,7,9,0.38,12,2,Rebecca Leslie,F,F,False
+Ottawa Charge / Montréal Victoire,2023-2024,23,1,8,9,0.39,2,1,Amanda Boulier,D,D,True
+Minnesota Frost,2023-2024,24,5,3,8,0.33,4,3,Michela Cava,C,F,False
+Ottawa Charge,2023-2024,23,2,6,8,0.35,8,-5,Aneta Tejralová,D,D,False
+Toronto Sceptres,2023-2024,23,2,6,8,0.35,10,0,Brittany Howard,F,F,False
+Minnesota Frost,2023-2024,24,2,6,8,0.33,16,0,Lee Stecklein,D,D,False
+New York Sirens,2023-2024,21,1,7,8,0.38,2,-7,Chloé Aurard-Bushee,LW,F,False
+Boston Fleet,2023-2024,17,4,3,7,0.41,2,-1,Loren Gabel,F,F,False
+Ottawa Charge,2023-2024,24,2,5,7,0.29,2,3,Ashton Bell,D,D,False
+Boston Fleet,2023-2024,23,4,2,6,0.26,4,-7,Taylor Girard,F,F,False
+Boston Fleet,2023-2024,20,3,3,6,0.3,0,5,Theresa Schafzahl,F,F,False
+Toronto Sceptres,2023-2024,24,3,3,6,0.25,2,7,Kali Flanagan,D,D,False
+Toronto Sceptres,2023-2024,24,3,3,6,0.25,6,2,Maggie Connors,F,F,False
+Minnesota Frost,2023-2024,24,3,3,6,0.25,8,0,Denisa Křížová,F,F,False
+Montréal Victoire,2023-2024,21,2,4,6,0.29,12,-4,Catherine Dubois,F,F,False
+Montréal Victoire,2023-2024,23,2,4,6,0.26,4,4,Gabrielle David,F,F,False
+Minnesota Frost,2023-2024,24,2,4,6,0.25,0,6,Natalie Buchbinder,D,D,False
+Ottawa Charge,2023-2024,23,1,5,6,0.26,10,-3,Natalie Snodgrass,F,F,False
+Toronto Sceptres,2023-2024,24,1,5,6,0.25,12,1,Allie Munroe,D,D,False
+Minnesota Frost,2023-2024,24,1,5,6,0.25,14,4,Maggie Flaherty,D,D,False
+Montréal Victoire,2023-2024,24,1,5,6,0.25,14,6,Kati Tabin,D,D,False
+Minnesota Frost,2023-2024,9,4,1,5,0.56,4,2,Abigail Boreen,F,F,False
+Montréal Victoire,2023-2024,6,3,2,5,0.83,4,6,Mélodie Daoust,F,F,False
+Boston Fleet,2023-2024,20,3,2,5,0.25,6,-4,Sophie Shirley,F,F,False
+Ottawa Charge / Montréal Victoire,2023-2024,13,2,3,5,0.38,4,0,Mikyla Grant-Mentis,F,F,True
+Montréal Victoire,2023-2024,15,2,3,5,0.33,2,-2,Ann-Sophie Bettez,F,F,False
+Toronto Sceptres,2023-2024,16,2,3,5,0.31,2,3,Victoria Bach,F,F,False
+New York Sirens,2023-2024,24,2,3,5,0.21,8,-7,Emma Woods,F,F,False
+Montréal Victoire,2023-2024,24,1,4,5,0.21,10,0,Sarah Lefort,F,F,False
+New York Sirens,2023-2024,24,1,4,5,0.21,14,-6,Brooke Hobson,D,D,False
+Toronto Sceptres,2023-2024,24,1,4,5,0.21,23,-1,Jesse Compher,F,F,False
+Ottawa Charge,2023-2024,24,0,5,5,0.21,14,-10,Jincy Roese,D,D,False
+Montréal Victoire,2023-2024,21,3,1,4,0.19,18,-6,Sarah Bujold,F,F,False
+New York Sirens,2023-2024,24,3,1,4,0.17,6,-15,Élizabeth Giguère,F,F,False
+Montréal Victoire,2023-2024,23,1,3,4,0.17,6,-2,Leah Lum,F,F,False
+Montréal Victoire,2023-2024,24,1,3,4,0.17,2,1,Jillian Dempsey,F,F,False
+Boston Fleet,2023-2024,24,1,3,4,0.17,2,-2,Sidney Morin,D,D,False
+Boston Fleet,2023-2024,24,1,3,4,0.17,6,-3,Gigi Marvin,F,F,False
+Boston Fleet,2023-2024,24,1,3,4,0.17,12,3,Emily Brown,D,D,False
+New York Sirens,2023-2024,23,2,1,3,0.13,4,-1,Kayla Vespa,F,F,False
+Minnesota Frost,2023-2024,24,2,1,3,0.13,6,-1,Sophia Kunin,F,F,False
+Boston Fleet,2023-2024,24,2,1,3,0.13,26,5,Kaleigh Fratkin,D,D,False
+Boston Fleet,2023-2024,10,1,2,3,0.3,2,1,Nicole Kosta,F,F,False
+Minnesota Frost,2023-2024,21,1,2,3,0.14,2,-1,Claire Butorac,F,F,False
+Boston Fleet,2023-2024,22,1,2,3,0.14,8,3,Jess Healey,D,D,False
+New York Sirens,2023-2024,24,1,2,3,0.13,4,-2,Alexandra Labelle,F,F,False
+Ottawa Charge,2023-2024,16,0,3,3,0.19,2,-3,Zoe Boyd,D,D,False
+Minnesota Frost,2023-2024,19,0,3,3,0.16,8,0,Liz Schepers,C/LW,F,False
+New York Sirens,2023-2024,19,0,3,3,0.16,10,-18,Micah Zandee-Hart,D,D,False
+Ottawa Charge,2023-2024,22,0,3,3,0.14,2,-11,Becca Gilmore,F,F,False
+New York Sirens,2023-2024,23,0,3,3,0.13,4,-3,Paetyn Levis,F,F,False
+Boston Fleet,2023-2024,24,0,3,3,0.13,8,-7,Jessica Digirolamo,D,D,False
+Montréal Victoire,2023-2024,24,0,3,3,0.13,12,2,Mariah Keopple,D,D,False
+Minnesota Frost / Boston Fleet,2023-2024,18,2,0,2,0.11,8,3,Abby Cook,D,D,True
+Toronto Sceptres,2023-2024,23,2,0,2,0.09,6,-6,Samantha Cogan,F,F,False
+Toronto Sceptres,2023-2024,24,2,0,2,0.08,4,-2,Alexa Vasko,F,F,False
+Ottawa Charge,2023-2024,24,2,0,2,0.08,4,-1,Akane Shiga,F,F,False
+Montréal Victoire,2023-2024,9,1,1,2,0.22,0,0,Kennedy Marchment,RW,F,False
+New York Sirens,2023-2024,18,1,1,2,0.11,10,-5,Jill Saulnier,F,F,False
+Minnesota Frost,2023-2024,23,1,1,2,0.09,8,4,Brittyn Fleming,LW,F,False
+Boston Fleet,2023-2024,23,1,1,2,0.09,8,-5,Amanda Pelkey,RW,F,False
+Montréal Victoire,2023-2024,24,1,1,2,0.08,12,-2,Catherine Daoust,D,D,False
+Montréal Victoire,2023-2024,21,0,2,2,0.1,4,1,Madison Bizal,D,D,False
+Minnesota Frost,2023-2024,24,0,2,2,0.08,0,1,Mellissa Channell,D,D,False
+Ottawa Charge,2023-2024,9,1,0,1,0.11,0,2,Kristin Della Rovere,C,F,False
+Ottawa Charge,2023-2024,15,1,0,1,0.07,4,-1,Fanni Garát-Gasparics,F,F,False
+Minnesota Frost,2023-2024,22,1,0,1,0.05,6,1,Brooke Bryant,F,F,False
+Boston Fleet,2023-2024,4,0,1,1,0.25,2,0,Kelly Babstock,F,F,False
+Minnesota Frost,2023-2024,7,0,1,1,0.14,2,-3,Sydney Brodt,F,F,False
+New York Sirens,2023-2024,13,0,1,1,0.08,4,1,Olivia Zafuto,D,D,False
+Montréal Victoire,2023-2024,17,0,1,1,0.06,0,1,Brigitte Laganière,D,D,False
+New York Sirens,2023-2024,20,0,1,1,0.05,2,2,Savannah Norcross,F,F,False
+Toronto Sceptres,2023-2024,20,0,1,1,0.05,6,7,Olivia Knowles,D,D,False
+Toronto Sceptres,2023-2024,23,0,1,1,0.04,2,-3,Kaitlin Willoughby,C/RW,F,False
+New York Sirens,2023-2024,23,0,1,1,0.04,4,-2,Madison Packer,F,F,False
+Minnesota Frost,2023-2024,23,0,1,1,0.04,6,-4,Clair DeGeorge,F,F,False
+Boston Fleet / Ottawa Charge,2023-2024,24,0,1,1,0.04,4,-6,Shiann Darkangelo,LW,F,True
+Toronto Sceptres,2023-2024,24,0,1,1,0.04,4,4,Lauriane Rougeau,D,D,False
+Ottawa Charge,2023-2024,1,0,0,0,0.0,0,-1,Victoria Howran,D,D,False
+New York Sirens,2023-2024,1,0,0,0,0.0,0,0,Carley Olivier,D,D,False
+Ottawa Charge,2023-2024,2,0,0,0,0.0,0,0,Malia Schneider,F,F,False
+New York Sirens,2023-2024,4,0,0,0,0.0,4,-3,Alexa Gruschow,F,F,False
+Toronto Sceptres,2023-2024,5,0,0,0,0.0,0,0,Jess Jones,F,F,False
+Montréal Victoire,2023-2024,7,0,0,0,0.0,8,0,Dominika Lásková,D,D,False
+Montréal Victoire,2023-2024,8,0,0,0,0.0,0,0,Alex Poznikoff,F,F,False
+Ottawa Charge,2023-2024,9,0,0,0,0.0,0,0,Samantha Davis,F,F,False
+Boston Fleet / Ottawa Charge,2023-2024,10,0,0,0,0.0,0,1,Samantha Isbell,D/F,D,True
+Toronto Sceptres,2023-2024,11,0,0,0,0.0,0,-4,Maude Poulin-Labelle,D,D,False
+Minnesota Frost,2023-2024,12,0,0,0,0.0,0,-1,Dominique Kremer,D,D,False
+Ottawa Charge,2023-2024,13,0,0,0,0.0,4,-1,Rosalie Demers,F,F,False
+Ottawa Charge,2023-2024,15,0,0,0,0.0,0,0,Emma Buckles,D,D,False
+Boston Fleet,2023-2024,16,0,0,0,0.0,2,1,Taylor Wenczkowski,F,F,False
+New York Sirens,2023-2024,21,0,0,0,0.0,2,-6,Johanna Fällman,D,D,False
+New York Sirens,2023-2024,22,0,0,0,0.0,6,-1,Taylor Baker,D,D,False
+Minnesota Frost,2023-2024,22,0,0,0,0.0,10,8,Emma Greco,D,D,False
+Boston Fleet,2024-2025,30,15,14,29,0.97,12,0,Hilary Knight,RW,F,False
+New York Sirens,2024-2025,30,13,16,29,0.97,35,10,Sarah Fillier,F,F,False
+Toronto Sceptres,2024-2025,30,12,15,27,0.9,12,-2,Daryl Watts,LW,F,False
+Montréal Victoire,2024-2025,30,19,7,26,0.87,21,17,Marie-Philip Poulin,C,F,False
+Minnesota Frost,2024-2025,30,12,12,24,0.8,4,12,Kendall Coyne Schofield,LW,F,False
+Toronto Sceptres,2024-2025,29,10,14,24,0.83,8,14,Hannah Miller,F,F,False
+New York Sirens,2024-2025,30,9,15,24,0.8,18,0,Jessie Eldridge,F,F,False
+Ottawa Charge,2024-2025,30,15,7,22,0.73,38,-2,Tereza Vanišová,F,F,False
+Montréal Victoire,2024-2025,27,11,11,22,0.81,6,12,Laura Stacey,F,F,False
+Minnesota Frost,2024-2025,29,8,14,22,0.76,6,1,Taylor Fox,C,F,False
+Minnesota Frost,2024-2025,25,7,15,22,0.88,10,12,Sophie Jaques,D,D,False
+Toronto Sceptres,2024-2025,30,6,16,22,0.73,36,0,Renata Fast,D,D,False
+New York Sirens,2024-2025,26,11,9,20,0.77,0,5,Alex Carpenter,C,F,False
+Ottawa Charge,2024-2025,30,9,10,19,0.63,10,1,Emily Clark,C,F,False
+Minnesota Frost,2024-2025,30,9,10,19,0.63,10,11,Michela Cava,C,F,False
+Boston Fleet,2024-2025,26,7,12,19,0.73,8,1,Alina Müller,C,F,False
+Boston Fleet,2024-2025,30,11,7,18,0.6,10,-4,Susanna Tapani,C/W,F,False
+Toronto Sceptres,2024-2025,30,9,9,18,0.6,10,2,Jesse Compher,F,F,False
+Montréal Victoire,2024-2025,30,5,13,18,0.6,2,10,Jennifer Gardiner,F,F,False
+Minnesota Frost,2024-2025,30,4,14,18,0.6,8,1,Claire Thompson,D,D,False
+Ottawa Charge,2024-2025,29,8,9,17,0.59,12,6,Shiann Darkangelo,LW,F,False
+New York Sirens,2024-2025,30,6,11,17,0.57,6,-8,Abby Roque,F,F,False
+New York Sirens,2024-2025,24,8,8,16,0.67,12,-1,Ella Shelton,D,D,False
+Ottawa Charge,2024-2025,29,5,11,16,0.55,16,-2,Gabbie Hughes,F,F,False
+Minnesota Frost,2024-2025,28,9,6,15,0.54,24,3,Britta Curl,C,F,False
+Minnesota Frost,2024-2025,29,8,7,15,0.52,25,2,Brooke McQuigge,F,F,False
+Ottawa Charge,2024-2025,28,7,8,15,0.54,8,-1,Brianne Jenner,C,F,False
+Toronto Sceptres,2024-2025,21,6,8,14,0.67,8,-10,Sarah Nurse,F,F,False
+Montréal Victoire,2024-2025,30,6,8,14,0.47,12,-9,Abigail Boreen,F,F,False
+Ottawa Charge,2024-2025,27,3,11,14,0.52,14,-9,Jincy Roese,D,D,False
+Boston Fleet,2024-2025,30,5,8,13,0.43,18,-5,Megan Keller,D,D,False
+Montréal Victoire,2024-2025,30,2,11,13,0.43,12,-1,Cayla Barnes,D,D,False
+Montréal Victoire,2024-2025,28,0,13,13,0.46,4,10,Erin Ambrose,D,D,False
+Boston Fleet,2024-2025,16,5,6,11,0.69,6,-4,Hannah Bilka,F,F,False
+Toronto Sceptres,2024-2025,30,5,6,11,0.37,18,1,Blayre Turnbull,F,F,False
+Minnesota Frost,2024-2025,30,3,8,11,0.37,12,3,Kelly Pannek,F,F,False
+Boston Fleet,2024-2025,30,3,8,11,0.37,14,5,Hannah Brandt,C,F,False
+Ottawa Charge,2024-2025,28,2,9,11,0.39,18,11,Ronja Savolainen,D,D,False
+Minnesota Frost,2024-2025,22,4,6,10,0.45,0,-7,Grace Zumwinkle,F,F,False
+Toronto Sceptres,2024-2025,30,4,6,10,0.33,6,3,Julia Gosling,F,F,False
+Boston Fleet,2024-2025,30,4,6,10,0.33,8,1,Jamie Lee Rattray,F,F,False
+Minnesota Frost,2024-2025,18,3,7,10,0.56,4,2,Dominique Petrie,F,F,False
+New York Sirens,2024-2025,30,1,9,10,0.33,16,-5,Micah Zandee-Hart,D,D,False
+Ottawa Charge,2024-2025,30,1,9,10,0.33,18,4,Aneta Tejralová,D,D,False
+Montréal Victoire,2024-2025,24,6,3,9,0.38,27,-1,Catherine Dubois,F,F,False
+Minnesota Frost,2024-2025,30,4,5,9,0.3,12,6,Denisa Křížová,F,F,False
+Toronto Sceptres,2024-2025,30,4,5,9,0.3,14,-5,Emma Maltais,F,F,False
+Montréal Victoire,2024-2025,30,3,6,9,0.3,4,2,Claire Dalton,C/RW,F,False
+Minnesota Frost,2024-2025,30,3,6,9,0.3,6,-2,Lee Stecklein,D,D,False
+Boston Fleet,2024-2025,30,3,6,9,0.3,8,1,Shay Maloney,F,F,False
+Montréal Victoire,2024-2025,30,3,6,9,0.3,8,7,Anna Wilgren,D,D,False
+Montréal Victoire,2024-2025,28,4,4,8,0.29,23,3,Kati Tabin,D,D,False
+Ottawa Charge,2024-2025,30,4,4,8,0.27,6,2,Mannon McMahon,F,F,False
+New York Sirens,2024-2025,30,4,4,8,0.27,10,0,Paetyn Levis,F,F,False
+Boston Fleet,2024-2025,30,3,5,8,0.27,10,0,Sidney Morin,D,D,False
+Montréal Victoire,2024-2025,30,3,5,8,0.27,18,4,Mikyla Grant-Mentis,F,F,False
+Ottawa Charge,2024-2025,30,2,6,8,0.27,18,-6,Danielle Serdachny,F,F,False
+Ottawa Charge,2024-2025,14,3,4,7,0.5,6,-4,Kateřina Mrázová,F/C,F,False
+Toronto Sceptres,2024-2025,30,3,4,7,0.23,6,-4,Kali Flanagan,D,D,False
+Toronto Sceptres,2024-2025,30,2,5,7,0.23,8,-5,Izzy Daniel,F,F,False
+New York Sirens,2024-2025,30,2,5,7,0.23,16,-4,Jaime Bourbonnais,D,D,False
+Minnesota Frost,2024-2025,29,1,6,7,0.24,2,4,Mellissa Channell,D,D,False
+Toronto Sceptres / Ottawa Charge,2024-2025,30,0,7,7,0.23,12,-2,Jocelyne Larocque,D,D,True
+New York Sirens,2024-2025,30,4,2,6,0.2,33,-2,Jade Downie-Landry,F,F,False
+Ottawa Charge,2024-2025,27,3,3,6,0.22,0,1,Ashton Bell,D,D,False
+Montréal Victoire,2024-2025,28,3,3,6,0.21,10,-5,Maureen Murphy,F,F,False
+Montréal Victoire,2024-2025,29,3,3,6,0.21,8,-3,Lina Ljungblom,C,F,False
+New York Sirens,2024-2025,23,2,4,6,0.26,2,-1,Maja Nylén Persson,D,D,False
+Minnesota Frost,2024-2025,27,2,4,6,0.22,0,-1,Liz Schepers,C/LW,F,False
+Boston Fleet,2024-2025,29,2,4,6,0.21,6,-5,Lexie Adzija,F,F,False
+Minnesota Frost,2024-2025,29,2,4,6,0.21,8,0,Claire Butorac,F,F,False
+Montréal Victoire,2024-2025,25,1,5,6,0.24,4,0,Amanda Boulier,D,D,False
+New York Sirens,2024-2025,27,0,6,6,0.22,6,-9,Elle Hartje,C,F,False
+Ottawa Charge / Toronto Sceptres,2024-2025,30,0,6,6,0.2,2,-2,Savannah Harmon,D,D,True
+Toronto Sceptres,2024-2025,14,3,2,5,0.36,2,-1,Natalie Spooner,F,F,False
+Boston Fleet,2024-2025,25,3,2,5,0.2,10,-3,Amanda Pelkey,RW,F,False
+Boston Fleet,2024-2025,30,3,2,5,0.17,6,1,Theresa Schafzahl,F,F,False
+New York Sirens / Boston Fleet,2024-2025,24,2,3,5,0.21,8,-3,Jill Saulnier,F,F,True
+Toronto Sceptres / Ottawa Charge,2024-2025,30,2,3,5,0.17,6,2,Victoria Bach,F,F,True
+Ottawa Charge,2024-2025,28,1,4,5,0.18,10,2,Stephanie Markowski,D,D,False
+Boston Fleet,2024-2025,30,1,4,5,0.17,12,8,Jessica Digirolamo,D,D,False
+New York Sirens,2024-2025,30,1,4,5,0.17,12,-11,Allyson Simpson,D,D,False
+Montréal Victoire,2024-2025,30,1,4,5,0.17,24,-12,Kristin O'Neill,F,F,False
+Boston Fleet,2024-2025,28,0,5,5,0.18,29,1,Sophie Shirley,F,F,False
+Montréal Victoire,2024-2025,29,3,1,4,0.14,14,1,Mariah Keopple,D,D,False
+Toronto Sceptres,2024-2025,30,3,1,4,0.13,14,2,Emma Woods,F,F,False
+Ottawa Charge,2024-2025,24,2,2,4,0.17,8,7,Alexa Vasko,F,F,False
+New York Sirens,2024-2025,27,2,2,4,0.15,2,-3,Chloé Aurard-Bushee,LW,F,False
+New York Sirens,2024-2025,29,2,2,4,0.14,4,-5,Élizabeth Giguère,F,F,False
+Montréal Victoire,2024-2025,19,1,3,4,0.21,2,4,Alexandra Labelle,F,F,False
+Minnesota Frost,2024-2025,26,1,3,4,0.15,6,-1,Brooke Bryant,F,F,False
+New York Sirens,2024-2025,29,1,3,4,0.14,8,-2,Gabby Rosenthal,F,F,False
+New York Sirens,2024-2025,29,1,3,4,0.14,10,-7,Brooke Hobson,D,D,False
+Boston Fleet,2024-2025,29,1,3,4,0.14,16,3,Emily Brown,D,D,False
+Boston Fleet,2024-2025,20,2,1,3,0.15,4,-1,Loren Gabel,F,F,False
+Boston Fleet / New York Sirens,2024-2025,23,1,2,3,0.13,16,-1,Taylor Girard,F,F,True
+Ottawa Charge / Toronto Sceptres,2024-2025,25,1,2,3,0.12,10,-2,Hayley Scamurra,F,F,True
+Ottawa Charge,2024-2025,27,1,2,3,0.11,4,-6,Rebecca Leslie,F,F,False
+Boston Fleet,2024-2025,27,1,2,3,0.11,14,-5,Sydney Bard,D,D,False
+Toronto Sceptres / New York Sirens,2024-2025,23,0,3,3,0.13,2,-2,Lauren Bernard,D,D,True
+Ottawa Charge,2024-2025,23,0,3,3,0.13,25,2,Zoe Boyd,D,D,False
+Montréal Victoire / Toronto Sceptres,2024-2025,25,0,3,3,0.12,4,-6,Anna Kjellbin,D,D,True
+Minnesota Frost,2024-2025,25,0,3,3,0.12,6,13,Mae Batherson,D,D,False
+Boston Fleet,2024-2025,28,0,3,3,0.11,8,3,Emma Greco,D,D,False
+Boston Fleet,2024-2025,28,0,3,3,0.11,8,-1,Daniela Pejšová,D,D,False
+Montréal Victoire,2024-2025,29,0,3,3,0.1,16,-2,Dara Greig,F,F,False
+Toronto Sceptres,2024-2025,30,2,0,2,0.07,6,-8,Maggie Connors,F,F,False
+Ottawa Charge,2024-2025,15,1,1,2,0.13,2,-3,Taylor House,F,F,False
+Ottawa Charge,2024-2025,21,1,1,2,0.1,2,-2,Natalie Snodgrass,F,F,False
+Minnesota Frost,2024-2025,21,1,1,2,0.1,6,-2,Katelyn Knoll,F,F,False
+Minnesota Frost,2024-2025,22,1,1,2,0.09,12,-5,Maggie Flaherty,D,D,False
+Ottawa Charge,2024-2025,28,1,1,2,0.07,6,-5,Anna Meixner,LW,F,False
+Minnesota Frost,2024-2025,29,1,1,2,0.07,4,-1,Klára Hymlárová,F,F,False
+New York Sirens,2024-2025,30,1,1,2,0.07,6,-12,Noora Tulus,C/RW,F,False
+Toronto Sceptres,2024-2025,30,1,1,2,0.07,8,-2,Allie Munroe,D,D,False
+Boston Fleet,2024-2025,9,0,2,2,0.22,0,3,Jillian Dempsey,F,F,False
+Toronto Sceptres,2024-2025,13,0,2,2,0.15,2,0,Laura Kluge,RW,F,False
+Minnesota Frost,2024-2025,19,0,2,2,0.11,2,-2,Natalie Buchbinder,D,D,False
+Toronto Sceptres,2024-2025,22,0,2,2,0.09,27,-1,Rylind MacKinnon,D,D,False
+Montréal Victoire,2024-2025,26,0,2,2,0.08,4,4,Clair DeGeorge,F,F,False
+Toronto Sceptres,2024-2025,1,1,0,1,1.0,0,1,Jessica Kondas,D,D,False
+New York Sirens,2024-2025,30,1,0,1,0.03,6,-10,Emmy Fecteau,C,F,False
+Toronto Sceptres,2024-2025,19,0,1,1,0.05,10,2,Megan Carter,D,D,False
+Toronto Sceptres / Montréal Victoire,2024-2025,27,0,1,1,0.04,0,-4,Kaitlin Willoughby,C/RW,F,True
+Toronto Sceptres,2024-2025,0,0,0,0,0.0,0,0,Samantha Cogan,F,F,False
+Montréal Victoire,2024-2025,1,0,0,0,0.0,0,0,Catherine Daoust,D,D,False
+Ottawa Charge,2024-2025,1,0,0,0,0.0,0,0,Jessica Adolfsson,D,D,False
+Minnesota Frost,2024-2025,2,0,0,0,0.0,0,-1,Charlotte Akervik,D,D,False
+Boston Fleet,2024-2025,2,0,0,0,0.0,0,0,Hadley Hartmetz,D,D,False
+New York Sirens,2024-2025,3,0,0,0,0.0,0,-1,Taylor Baker,D,D,False
+Toronto Sceptres,2024-2025,3,0,0,0,0.0,0,-1,Anneke Rankila,F,F,False
+Montréal Victoire,2024-2025,3,0,0,0,0.0,0,-1,Gabrielle David,F,F,False
+Montréal Victoire,2024-2025,4,0,0,0,0.0,0,-1,Kelly-Ann Nadeau,D,D,False
+Ottawa Charge,2024-2025,4,0,0,0,0.0,2,-1,Samantha Isbell,D/F,D,False
+Montréal Victoire,2024-2025,5,0,0,0,0.0,2,-1,Dominika Lásková,D,D,False
+Minnesota Frost,2024-2025,9,0,0,0,0.0,0,-2,Kaitlyn O'Donohoe,F,F,False
+Boston Fleet,2024-2025,9,0,0,0,0.0,9,-1,Kelly Babstock,F,F,False
+New York Sirens,2024-2025,10,0,0,0,0.0,0,-2,Kayla Vespa,F,F,False
+New York Sirens,2024-2025,12,0,0,0,0.0,0,1,Olivia Knowles,D,D,False
+Toronto Sceptres,2024-2025,20,0,0,0,0.0,4,-5,Noemi Neubauerová,D,D,False
+Minnesota Frost,2025-2026,30,16,17,33,1.1,6,13,Kelly Pannek,F,F,False
+Minnesota Frost,2025-2026,30,13,17,30,1.0,12,18,Taylor Fox,C,F,False
+Minnesota Frost,2025-2026,30,11,18,29,0.97,22,7,Britta Curl,C,F,False
+Ottawa Charge,2025-2026,30,12,14,26,0.87,8,2,Brianne Jenner,C,F,False
+Seattle Torrent / Boston Fleet,2025-2026,30,14,9,23,0.77,4,-1,Jessie Eldridge,F,F,True
+Ottawa Charge,2025-2026,30,14,9,23,0.77,10,2,Rebecca Leslie,F,F,False
+Minnesota Frost,2025-2026,29,13,10,23,0.79,6,5,Grace Zumwinkle,F,F,False
+Minnesota Frost,2025-2026,23,12,11,23,1.0,0,22,Kendall Coyne Schofield,LW,F,False
+New York Sirens,2025-2026,29,9,14,23,0.79,14,-5,Sarah Fillier,F,F,False
+Montréal Victoire,2025-2026,29,8,14,22,0.76,31,10,Abby Roque,F,F,False
+New York Sirens,2025-2026,28,7,15,22,0.79,2,-7,Casey O'Brien,F,F,False
+Boston Fleet,2025-2026,30,7,15,22,0.73,8,10,Megan Keller,D,D,False
+Montréal Victoire,2025-2026,30,7,15,22,0.73,12,16,Laura Stacey,F,F,False
+Boston Fleet,2025-2026,30,4,17,21,0.7,8,10,Alina Müller,C,F,False
+Seattle Torrent,2025-2026,30,12,8,20,0.67,2,-6,Alex Carpenter,C,F,False
+Vancouver Goldeneyes,2025-2026,30,9,11,20,0.67,8,-1,Sophie Jaques,D,D,False
+Seattle Torrent,2025-2026,30,6,14,20,0.67,10,-9,Julia Gosling,F,F,False
+Toronto Sceptres,2025-2026,27,10,9,19,0.7,4,0,Daryl Watts,LW,F,False
+Vancouver Goldeneyes,2025-2026,30,9,10,19,0.63,4,0,Jennifer Gardiner,F,F,False
+Boston Fleet,2025-2026,30,5,14,19,0.63,6,3,Haley Winn,D,D,False
+Montréal Victoire,2025-2026,30,3,16,19,0.63,10,16,Nicole Gosling,D,D,False
+Minnesota Frost,2025-2026,30,2,17,19,0.63,4,9,Kendall Cooper,D,D,False
+Montréal Victoire,2025-2026,19,9,9,18,0.95,20,5,Marie-Philip Poulin,C,F,False
+Boston Fleet,2025-2026,30,9,9,18,0.6,10,11,Susanna Tapani,C/W,F,False
+Vancouver Goldeneyes,2025-2026,30,7,11,18,0.6,12,-5,Hannah Miller,F,F,False
+Toronto Sceptres,2025-2026,30,9,8,17,0.57,10,1,Blayre Turnbull,F,F,False
+Vancouver Goldeneyes,2025-2026,28,4,13,17,0.61,18,-1,Claire Thompson,D,D,False
+Montréal Victoire,2025-2026,30,8,8,16,0.53,20,7,Hayley Scamurra,F,F,False
+Seattle Torrent,2025-2026,30,7,9,16,0.53,8,-1,Danielle Serdachny,F,F,False
+Ottawa Charge,2025-2026,28,5,11,16,0.57,16,-6,Gabbie Hughes,F,F,False
+Vancouver Goldeneyes,2025-2026,19,9,6,15,0.79,10,1,Sarah Nurse,F,F,False
+Boston Fleet / Seattle Torrent,2025-2026,30,4,11,15,0.5,0,7,Theresa Schafzahl,F,F,True
+Vancouver Goldeneyes,2025-2026,30,4,11,15,0.5,10,6,Tereza Vanišová,F,F,False
+Minnesota Frost,2025-2026,30,3,12,15,0.5,4,10,Mae Batherson,D,D,False
+Boston Fleet,2025-2026,29,7,7,14,0.48,6,17,Abby Newhook,F,F,False
+Seattle Torrent,2025-2026,22,5,9,14,0.64,8,0,Hilary Knight,RW,F,False
+Minnesota Frost,2025-2026,28,1,13,14,0.5,6,12,Lee Stecklein,D,D,False
+Ottawa Charge,2025-2026,30,7,6,13,0.43,8,7,Sarah Wozniewicz,F,F,False
+Minnesota Frost,2025-2026,30,4,9,13,0.43,10,5,Abby Hustler,F,F,False
+New York Sirens,2025-2026,21,11,1,12,0.57,45,0,Kristýna Kaltounková,F,F,False
+Ottawa Charge,2025-2026,28,10,2,12,0.43,14,0,Fanuza Kadirova,LW/C,F,False
+Toronto Sceptres,2025-2026,30,6,6,12,0.4,14,-5,Jesse Compher,F,F,False
+Boston Fleet,2025-2026,30,4,8,12,0.4,10,4,Jamie Lee Rattray,F,F,False
+Montréal Victoire,2025-2026,30,2,10,12,0.4,12,10,Kati Tabin,D,D,False
+New York Sirens,2025-2026,30,2,9,11,0.37,16,-8,Maja Nylén Persson,D,D,False
+Vancouver Goldeneyes,2025-2026,28,7,3,10,0.36,12,-4,Izzy Daniel,F,F,False
+Montréal Victoire,2025-2026,30,5,5,10,0.33,6,5,Natálie Mlýnková,F,F,False
+New York Sirens,2025-2026,30,5,5,10,0.33,10,-7,Paetyn Levis,F,F,False
+Ottawa Charge,2025-2026,30,4,6,10,0.33,10,-4,Ronja Savolainen,D,D,False
+New York Sirens,2025-2026,29,3,7,10,0.34,24,1,Maddi Wheeler,F,F,False
+Toronto Sceptres,2025-2026,30,3,7,10,0.33,24,-8,Emma Maltais,F,F,False
+Seattle Torrent,2025-2026,30,3,7,10,0.33,26,-11,Anna Wilgren,D,D,False
+Toronto Sceptres,2025-2026,26,1,9,10,0.38,18,-3,Renata Fast,D,D,False
+New York Sirens,2025-2026,28,1,9,10,0.36,12,-7,Jaime Bourbonnais,D,D,False
+Toronto Sceptres,2025-2026,30,1,9,10,0.33,6,2,Claire Dalton,C/RW,F,False
+Minnesota Frost,2025-2026,30,7,2,9,0.3,18,2,Katelyn Knoll,F,F,False
+Boston Fleet,2025-2026,29,5,4,9,0.31,2,2,Liz Schepers,C/LW,F,False
+Seattle Torrent,2025-2026,14,4,5,9,0.64,4,-6,Hannah Bilka,F,F,False
+Montréal Victoire,2025-2026,21,4,5,9,0.43,8,10,Lina Ljungblom,C,F,False
+Vancouver Goldeneyes,2025-2026,30,4,5,9,0.3,14,-1,Abigail Boreen,F,F,False
+Montréal Victoire,2025-2026,30,4,5,9,0.3,35,5,Maggie Flaherty,D,D,False
+Boston Fleet,2025-2026,22,3,6,9,0.41,8,6,Sophie Shirley,F,F,False
+Montréal Victoire,2025-2026,27,3,6,9,0.33,12,5,Skylar Irving,F,F,False
+Ottawa Charge,2025-2026,30,3,6,9,0.3,4,-6,Emily Clark,C,F,False
+Vancouver Goldeneyes,2025-2026,30,3,6,9,0.3,16,-6,Michelle Karvinen,LW/RW,F,False
+New York Sirens,2025-2026,28,2,7,9,0.32,2,-11,Anne Cherkowski,F,F,False
+Ottawa Charge,2025-2026,30,2,7,9,0.3,8,-3,Kateřina Mrázová,F/C,F,False
+Ottawa Charge,2025-2026,30,2,7,9,0.3,31,3,Peyton Hemp,F,F,False
+Vancouver Goldeneyes / Ottawa Charge,2025-2026,30,1,8,9,0.3,10,1,Michela Cava,C,F,True
+Ottawa Charge,2025-2026,30,1,8,9,0.3,18,-5,Rory Guilday,D,D,False
+New York Sirens,2025-2026,17,7,1,8,0.47,34,2,Taylor Girard,F,F,False
+Montréal Victoire,2025-2026,30,4,4,8,0.27,4,-1,Shiann Darkangelo,LW,F,False
+Minnesota Frost,2025-2026,29,3,5,8,0.28,6,-5,Klára Hymlárová,F,F,False
+Toronto Sceptres,2025-2026,30,3,5,8,0.27,6,-7,Natalie Spooner,F,F,False
+Seattle Torrent,2025-2026,30,3,5,8,0.27,20,-16,Cayla Barnes,D,D,False
+Seattle Torrent,2025-2026,23,2,6,8,0.35,25,-4,Aneta Tejralová,D,D,False
+Ottawa Charge,2025-2026,30,1,7,8,0.27,18,7,Jocelyne Larocque,D,D,False
+Minnesota Frost,2025-2026,30,0,8,8,0.27,2,-6,Sidney Morin,D,D,False
+Montréal Victoire,2025-2026,21,4,3,7,0.33,0,1,Maureen Murphy,F,F,False
+Boston Fleet,2025-2026,30,3,4,7,0.23,10,1,Shay Maloney,F,F,False
+Toronto Sceptres,2025-2026,30,3,4,7,0.23,12,-3,Ella Shelton,D,D,False
+Toronto Sceptres,2025-2026,30,2,5,7,0.23,4,-10,Kali Flanagan,D,D,False
+Minnesota Frost / New York Sirens,2025-2026,30,2,5,7,0.23,4,-5,Denisa Křížová,F,F,True
+Boston Fleet,2025-2026,27,0,7,7,0.26,8,7,Hadley Hartmetz,D,D,False
+New York Sirens / Minnesota Frost,2025-2026,28,0,7,7,0.25,6,-3,Jincy Roese,D,D,True
+New York Sirens,2025-2026,29,0,7,7,0.24,6,3,Elle Hartje,C,F,False
+New York Sirens,2025-2026,29,4,2,6,0.21,6,-3,Anna Bargman,F,F,False
+Boston Fleet,2025-2026,30,4,2,6,0.2,12,-3,Ella Huber,F,F,False
+Ottawa Charge / Vancouver Goldeneyes,2025-2026,30,4,2,6,0.2,16,-5,Mannon McMahon,F,F,True
+Seattle Torrent,2025-2026,25,3,3,6,0.24,8,-7,Mikyla Grant-Mentis,F,F,False
+Montréal Victoire,2025-2026,29,3,3,6,0.21,4,2,Kaitlin Willoughby,C/RW,F,False
+Ottawa Charge / Vancouver Goldeneyes,2025-2026,30,3,3,6,0.2,6,-1,Anna Meixner,LW,F,True
+Boston Fleet,2025-2026,25,2,4,6,0.24,24,1,Jill Saulnier,F,F,False
+Vancouver Goldeneyes,2025-2026,30,2,4,6,0.2,0,2,Ashton Bell,D,D,False
+Toronto Sceptres,2025-2026,30,2,4,6,0.2,6,-10,Savannah Harmon,D,D,False
+Montréal Victoire,2025-2026,21,0,6,6,0.29,2,9,Erin Ambrose,D,D,False
+Montréal Victoire,2025-2026,24,4,1,5,0.21,6,7,Catherine Dubois,F,F,False
+Seattle Torrent,2025-2026,30,4,1,5,0.17,10,-14,Lexie Adzija,F,F,False
+New York Sirens,2025-2026,30,4,1,5,0.17,14,-9,Kristin O'Neill,F,F,False
+Boston Fleet,2025-2026,10,3,2,5,0.5,4,0,Olivia Mobley,F,F,False
+Montréal Victoire,2025-2026,29,3,2,5,0.17,20,6,Dara Greig,F,F,False
+Toronto Sceptres,2025-2026,30,3,2,5,0.17,6,-6,Maggie Connors,F,F,False
+New York Sirens,2025-2026,30,3,2,5,0.17,16,-1,Allyson Simpson,D,D,False
+Ottawa Charge / Vancouver Goldeneyes,2025-2026,28,2,3,5,0.18,8,-4,Anna Shokhina,RW,F,True
+Seattle Torrent,2025-2026,29,2,3,5,0.17,4,-14,Natalie Snodgrass,F,F,False
+Ottawa Charge,2025-2026,30,1,4,5,0.17,6,6,Stephanie Markowski,D,D,False
+Seattle Torrent,2025-2026,30,1,4,5,0.17,26,-4,Megan Carter,D,D,False
+Boston Fleet,2025-2026,27,2,2,4,0.15,6,6,Daniela Pejšová,D,D,False
+Ottawa Charge,2025-2026,23,1,3,4,0.17,8,-4,Brooke Hobson,D,D,False
+New York Sirens,2025-2026,29,1,3,4,0.14,50,0,Micah Zandee-Hart,D,D,False
+Toronto Sceptres,2025-2026,30,1,3,4,0.13,4,2,Anna Kjellbin,D,D,False
+Seattle Torrent,2025-2026,25,0,4,4,0.16,8,-1,Lyndie Lobdell,D,D,False
+Ottawa Charge,2025-2026,25,0,4,4,0.16,16,5,Kathryn Reilly,D,D,False
+Montréal Victoire,2025-2026,28,0,4,4,0.14,4,5,Alexandra Labelle,F,F,False
+Seattle Torrent,2025-2026,30,0,4,4,0.13,12,-7,Emily Brown,D,D,False
+Toronto Sceptres,2025-2026,30,3,0,3,0.1,6,-5,Sara Hjalmarsson,C,F,False
+Minnesota Frost,2025-2026,10,2,1,3,0.3,10,-3,Dominique Petrie,F,F,False
+Boston Fleet,2025-2026,28,2,1,3,0.11,14,4,Riley Brengman,D,D,False
+Ottawa Charge,2025-2026,30,2,1,3,0.1,10,-3,Alexa Vasko,F,F,False
+New York Sirens,2025-2026,11,1,2,3,0.27,2,-1,Nicole Vallario,D,D,False
+Montréal Victoire,2025-2026,29,1,2,3,0.1,10,3,Jessica Digirolamo,D,D,False
+Toronto Sceptres,2025-2026,30,1,2,3,0.1,6,-7,Kiara Zanon,F,F,False
+Vancouver Goldeneyes,2025-2026,20,0,3,3,0.15,0,-2,Nina Jobst-Smith,D,D,False
+Seattle Torrent,2025-2026,29,0,3,3,0.1,0,-5,Mariah Keopple,D,D,False
+Minnesota Frost,2025-2026,30,0,3,3,0.1,6,-4,Claire Butorac,F,F,False
+Montréal Victoire,2025-2026,30,0,3,3,0.1,8,5,Amanda Boulier,D,D,False
+Boston Fleet,2025-2026,30,0,3,3,0.1,12,0,Hannah Brandt,C,F,False
+Montréal Victoire,2025-2026,23,2,0,2,0.09,6,-1,Jade Downie-Landry,F,F,False
+Seattle Torrent,2025-2026,9,1,1,2,0.22,2,1,Gabrielle David,F,F,False
+Boston Fleet,2025-2026,16,1,1,2,0.13,8,1,Loren Gabel,F,F,False
+New York Sirens,2025-2026,23,1,1,2,0.09,4,-3,Savannah Norcross,F,F,False
+Minnesota Frost,2025-2026,25,1,1,2,0.08,4,12,Natalie Buchbinder,D,D,False
+Boston Fleet,2025-2026,25,1,1,2,0.08,25,1,Laura Kluge,RW,F,False
+Vancouver Goldeneyes,2025-2026,26,1,1,2,0.08,12,-1,Gabby Rosenthal,F,F,False
+Vancouver Goldeneyes,2025-2026,27,1,1,2,0.07,2,-4,Anna Segedi,LW,F,False
+Toronto Sceptres,2025-2026,27,1,1,2,0.07,14,-6,Emma Gentry,F,F,False
+Minnesota Frost,2025-2026,28,1,1,2,0.07,12,-3,Peyton Anderson,F,F,False
+Toronto Sceptres,2025-2026,30,1,1,2,0.07,8,-4,Emma Woods,F,F,False
+Boston Fleet,2025-2026,13,0,2,2,0.15,0,3,Mia Biotti,D,D,False
+Minnesota Frost,2025-2026,16,0,2,2,0.13,0,-1,Madison Bizal,D,D,False
+Toronto Sceptres,2025-2026,19,0,2,2,0.11,12,2,Allie Munroe,D,D,False
+Seattle Torrent,2025-2026,24,0,2,2,0.08,6,-5,Lily Delianedis,F,F,False
+Toronto Sceptres / New York Sirens,2025-2026,26,0,2,2,0.08,6,1,Clair DeGeorge,F,F,True
+Toronto Sceptres,2025-2026,29,0,2,2,0.07,23,0,Clara Van Wieren,F,F,False
+Vancouver Goldeneyes,2025-2026,30,0,2,2,0.07,0,-7,Sydney Bard,D,D,False
+New York Sirens,2025-2026,30,0,2,2,0.07,2,-6,Lauren Bernard,D,D,False
+Vancouver Goldeneyes,2025-2026,30,0,2,2,0.07,4,-1,Mellissa Channell,D,D,False
+New York Sirens,2025-2026,30,0,2,2,0.07,6,0,Kayla Vespa,F,F,False
+Vancouver Goldeneyes / Ottawa Charge,2025-2026,30,0,2,2,0.07,10,-7,Brooke McQuigge,F,F,True
+Vancouver Goldeneyes / Ottawa Charge,2025-2026,30,0,2,2,0.07,25,-4,Emma Greco,D,D,True
+Toronto Sceptres,2025-2026,5,1,0,1,0.2,0,1,Lauren Messier,F,F,False
+Montréal Victoire,2025-2026,6,1,0,1,0.17,4,1,Maya Labad,F,F,False
+Minnesota Frost,2025-2026,9,1,0,1,0.11,0,0,Kaitlyn O'Donohoe,F,F,False
+Seattle Torrent,2025-2026,11,1,0,1,0.09,0,-3,Jada Habisch,F,F,False
+Vancouver Goldeneyes,2025-2026,17,1,0,1,0.06,4,-4,Katie Chan,C,F,False
+Vancouver Goldeneyes,2025-2026,27,1,0,1,0.04,6,-2,Maddy Samoskevich,D/C,D,False
+Ottawa Charge,2025-2026,8,0,1,1,0.13,0,-3,Samantha Isbell,D/F,D,False
+Vancouver Goldeneyes,2025-2026,12,0,1,1,0.08,0,0,Darcie Lappan,F,F,False
+Boston Fleet,2025-2026,12,0,1,1,0.08,4,2,Zoe Boyd,D,D,False
+Minnesota Frost,2025-2026,13,0,1,1,0.08,6,-4,Élizabeth Giguère,F,F,False
+Seattle Torrent,2025-2026,23,0,1,1,0.04,8,-6,Brooke Bryant,F,F,False
+Minnesota Frost,2025-2026,27,0,1,1,0.04,14,-3,Brooke Becker,D,D,False
+Minnesota Frost,2025-2026,28,0,1,1,0.04,0,-9,Vanessa Upson,F,F,False
+Boston Fleet,2025-2026,28,0,1,1,0.04,14,6,Rylind MacKinnon,D,D,False
+New York Sirens,2025-2026,28,0,1,1,0.04,27,-6,Emmy Fecteau,C,F,False
+Vancouver Goldeneyes,2025-2026,1,0,0,0,0.0,0,0,Brianna Brooks,C,F,False
+Seattle Torrent,2025-2026,1,0,0,0,0.0,0,0,Emily Zumwinkle,D,D,False
+Ottawa Charge,2025-2026,2,0,0,0,0.0,0,0,Olivia Wallin,F,F,False
+Vancouver Goldeneyes,2025-2026,2,0,0,0,0.0,0,0,Sini Karjalainen,D,D,False
+New York Sirens,2025-2026,3,0,0,0,0.0,0,0,Olivia Knowles,D,D,False
+Vancouver Goldeneyes,2025-2026,3,0,0,0,0.0,0,0,Malia Schneider,F,F,False
+Boston Fleet,2025-2026,3,0,0,0,0.0,2,0,Noemi Neubauerová,D,D,False
+New York Sirens,2025-2026,4,0,0,0,0.0,0,-2,Kira Juodikis,F,F,False
+Toronto Sceptres,2025-2026,5,0,0,0,0.0,2,0,Kristin Della Rovere,C,F,False
+Montréal Victoire,2025-2026,6,0,0,0,0.0,0,-1,Kelly-Ann Nadeau,D,D,False
+Boston Fleet,2025-2026,6,0,0,0,0.0,0,0,Olivia Zafuto,D,D,False
+Minnesota Frost,2025-2026,6,0,0,0,0.0,0,-1,Samantha Cogan,F,F,False
+Montréal Victoire,2025-2026,6,0,0,0,0.0,2,0,Nadia Mattivi,D,D,False
+Ottawa Charge,2025-2026,7,0,0,0,0.0,2,-1,Vita Poniatovskaia,D,D,False
+Toronto Sceptres,2025-2026,11,0,0,0,0.0,2,-1,Hanna Baskin,D,D,False
+Montréal Victoire,2025-2026,12,0,0,0,0.0,0,2,Tamara Giaquinto,D,D,False
+Toronto Sceptres,2025-2026,14,0,0,0,0.0,2,2,Jessica Kondas,D,D,False
+New York Sirens,2025-2026,16,0,0,0,0.0,0,-3,Dayle Ross,D,D,False
+Seattle Torrent,2025-2026,16,0,0,0,0.0,0,-4,Sydney Langseth,F,F,False
+Seattle Torrent,2025-2026,18,0,0,0,0.0,2,-3,Jenna Buglioni,C,F,False
+Seattle Torrent,2025-2026,20,0,0,0,0.0,2,-4,Marah Wagner,F,F,False
+Ottawa Charge,2025-2026,29,0,0,0,0.0,8,-6,Taylor House,F,F,False

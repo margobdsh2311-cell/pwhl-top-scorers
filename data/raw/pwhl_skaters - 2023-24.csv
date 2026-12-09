@@ -1,0 +1,135 @@
+player,team,season,games_played,goals,assists,points,points_per_game,penalty_minutes,plus_minus
+Natalie Spooner (F),PWHL Toronto,2023-2024,24,20,7,27,1.13,4,11
+Sarah Nurse (F),PWHL Toronto,2023-2024,24,11,12,23,0.96,14,6
+Marie-Philip Poulin (C),PWHL Montréal,2023-2024,21,10,13,23,1.1,14,8
+Alex Carpenter (C),PWHL New York,2023-2024,24,8,15,23,0.96,0,-8
+Ella Shelton (D),PWHL New York,2023-2024,24,7,14,21,0.88,12,-6
+Brianne Jenner (C),PWHL Ottawa,2023-2024,24,9,11,20,0.83,4,1
+Grace Zumwinkle (F),PWHL Minnesota,2023-2024,24,11,8,19,0.79,4,6
+Emma Maltais (F),PWHL Toronto,2023-2024,24,4,15,19,0.79,16,7
+Laura Stacey (F),PWHL Montréal,2023-2024,23,10,8,18,0.78,2,4
+Kateřina Mrázová (F/C),PWHL Ottawa,2023-2024,23,6,12,18,0.78,16,-2
+Erin Ambrose (D),PWHL Montréal,2023-2024,24,4,14,18,0.75,4,5
+Daryl Watts (LW),PWHL Ottawa,2023-2024,24,10,7,17,0.71,8,-2
+Kendall Coyne Schofield (LW),PWHL Minnesota,2023-2024,24,6,10,16,0.67,6,12
+Maureen Murphy (F),PWHL Montréal,2023-2024,24,5,11,16,0.67,4,3
+Alina Müller (C),PWHL Boston,2023-2024,24,5,11,16,0.67,6,7
+Kelly Pannek (F),PWHL Minnesota,2023-2024,24,4,12,16,0.67,2,11
+Emily Clark (C),PWHL Ottawa,2023-2024,24,4,11,15,0.63,10,2
+Megan Keller (D),PWHL Boston,2023-2024,24,4,11,15,0.63,12,9
+Hannah Miller (F),PWHL Toronto,2023-2024,23,7,7,14,0.61,8,6
+Jessie Eldridge (F),PWHL New York,2023-2024,24,7,7,14,0.58,10,-9
+Jade Downie-Landry (F),PWHL New York,2023-2024,24,8,5,13,0.54,18,-9
+Abby Roque (F),PWHL New York,2023-2024,24,6,7,13,0.54,31,-15
+Jaime Bourbonnais (D),PWHL New York,2023-2024,24,5,8,13,0.54,12,-12
+Taylor Fox (C),PWHL Minnesota,2023-2024,19,4,9,13,0.68,8,5
+Susanna Tapani (C/W),PWHL Minnesota/PWHL Boston,2023-2024,26,4,9,13,0.5,8,15
+Renata Fast (D),PWHL Toronto,2023-2024,24,3,10,13,0.54,12,0
+Gabbie Hughes (F),PWHL Ottawa,2023-2024,24,9,3,12,0.5,20,1
+Savannah Harmon (D),PWHL Ottawa,2023-2024,24,3,9,12,0.5,8,-2
+Tereza Vanišová (F),PWHL Montréal/PWHL Ottawa,2023-2024,23,2,10,12,0.52,37,-2
+Hilary Knight (RW),PWHL Boston,2023-2024,24,6,5,11,0.46,6,8
+Lexie Adzija (F),PWHL Ottawa/ PWHL Boston,2023-2024,24,6,5,11,0.46,6,-1
+Jamie Lee Rattray (F),PWHL Boston,2023-2024,24,3,8,11,0.46,8,0
+Hayley Scamurra (F),PWHL Ottawa,2023-2024,24,5,5,10,0.42,2,2
+Hannah Brandt (C),PWHL Boston,2023-2024,24,5,5,10,0.42,4,-4
+Sophie Jaques (D),PWHL Boston/ PWHL Minnesota,2023-2024,22,2,8,10,0.45,4,-1
+Jocelyne Larocque (D),PWHL Toronto,2023-2024,23,1,9,10,0.43,6,8
+Claire Dalton (C/RW),PWHL Montréal,2023-2024,20,5,4,9,0.45,0,3
+Kristin O'Neill (F),PWHL Montréal,2023-2024,23,4,5,9,0.39,8,-1
+Blayre Turnbull (F),PWHL Toronto,2023-2024,24,3,6,9,0.38,16,4
+Rebecca Leslie (F),PWHL Toronto,2023-2024,24,2,7,9,0.38,12,2
+Amanda Boulier (D),PWHL Ottawa/ PWHL Montréal,2023-2024,23,1,8,9,0.39,2,1
+Michela Cava (C),PWHL Minnesota,2023-2024,24,5,3,8,0.33,4,3
+Aneta Tejralová (D),PWHL Ottawa,2023-2024,23,2,6,8,0.35,8,-5
+Brittany Howard (F),PWHL Toronto,2023-2024,23,2,6,8,0.35,10,0
+Lee Stecklein (D),PWHL Minnesota,2023-2024,24,2,6,8,0.33,16,0
+Chloé Aurard-Bushee (LW),PWHL New York,2023-2024,21,1,7,8,0.38,2,-7
+Loren Gabel (F),PWHL Boston,2023-2024,17,4,3,7,0.41,2,-1
+Ashton Bell (D),PWHL Ottawa,2023-2024,24,2,5,7,0.29,2,3
+Taylor Girard (F),PWHL Boston,2023-2024,23,4,2,6,0.26,4,-7
+Theresa Schafzahl (F),PWHL Boston,2023-2024,20,3,3,6,0.3,0,5
+Kali Flanagan (D),PWHL Toronto,2023-2024,24,3,3,6,0.25,2,7
+Maggie Connors (F),PWHL Toronto,2023-2024,24,3,3,6,0.25,6,2
+Denisa Křížová (F),PWHL Minnesota,2023-2024,24,3,3,6,0.25,8,0
+Catherine Dubois (F),PWHL Montréal,2023-2024,21,2,4,6,0.29,12,-4
+Gabrielle David (F),PWHL Montréal,2023-2024,23,2,4,6,0.26,4,4
+Natalie Buchbinder (D),PWHL Minnesota,2023-2024,24,2,4,6,0.25,0,6
+Natalie Snodgrass (F),PWHL Ottawa,2023-2024,23,1,5,6,0.26,10,-3
+Allie Munroe (D),PWHL Toronto,2023-2024,24,1,5,6,0.25,12,1
+Maggie Flaherty (D),PWHL Minnesota,2023-2024,24,1,5,6,0.25,14,4
+Kati Tabin (D),PWHL Montréal,2023-2024,24,1,5,6,0.25,14,6
+Abigail Boreen (F),PWHL Minnesota,2023-2024,9,4,1,5,0.56,4,2
+Mélodie Daoust (F),PWHL Montréal,2023-2024,6,3,2,5,0.83,4,6
+Sophie Shirley (F),PWHL Boston,2023-2024,20,3,2,5,0.25,6,-4
+Mikyla Grant-Mentis (F),PWHL Ottawa/ PWHL Montréal,2023-2024,13,2,3,5,0.38,4,0
+Ann-Sophie Bettez (F),PWHL Montréal,2023-2024,15,2,3,5,0.33,2,-2
+Victoria Bach (F),PWHL Toronto,2023-2024,16,2,3,5,0.31,2,3
+Emma Woods (F),PWHL New York,2023-2024,24,2,3,5,0.21,8,-7
+Sarah Lefort (F),PWHL Montréal,2023-2024,24,1,4,5,0.21,10,0
+Brooke Hobson (D),PWHL New York,2023-2024,24,1,4,5,0.21,14,-6
+Jesse Compher (F),PWHL Toronto,2023-2024,24,1,4,5,0.21,23,-1
+Jincy Roese (D),PWHL Ottawa,2023-2024,24,0,5,5,0.21,14,-10
+Sarah Bujold (F),PWHL Montréal,2023-2024,21,3,1,4,0.19,18,-6
+Élizabeth Giguère (F),PWHL New York,2023-2024,24,3,1,4,0.17,6,-15
+Leah Lum (F),PWHL Montréal,2023-2024,23,1,3,4,0.17,6,-2
+Jillian Dempsey (F),PWHL Montréal,2023-2024,24,1,3,4,0.17,2,1
+Sidney Morin (D),PWHL Boston,2023-2024,24,1,3,4,0.17,2,-2
+Gigi Marvin (F),PWHL Boston,2023-2024,24,1,3,4,0.17,6,-3
+Emily Brown (D),PWHL Boston,2023-2024,24,1,3,4,0.17,12,3
+Kayla Vespa (F),PWHL New York,2023-2024,23,2,1,3,0.13,4,-1
+Sophia Kunin (F),PWHL Minnesota,2023-2024,24,2,1,3,0.13,6,-1
+Kaleigh Fratkin (D),PWHL Boston,2023-2024,24,2,1,3,0.13,26,5
+Nicole Kosta (F),PWHL Boston,2023-2024,10,1,2,3,0.3,2,1
+Claire Butorac (F),PWHL Minnesota,2023-2024,21,1,2,3,0.14,2,-1
+Jess Healey (D),PWHL Boston,2023-2024,22,1,2,3,0.14,8,3
+Alexandra Labelle (F),PWHL New York,2023-2024,24,1,2,3,0.13,4,-2
+Zoe Boyd (D),PWHL Ottawa,2023-2024,16,0,3,3,0.19,2,-3
+Liz Schepers (C/LW),PWHL Minnesota,2023-2024,19,0,3,3,0.16,8,0
+Micah Zandee-Hart (D),PWHL New York,2023-2024,19,0,3,3,0.16,10,-18
+Becca Gilmore (F),PWHL Ottawa,2023-2024,22,0,3,3,0.14,2,-11
+Paetyn Levis (F),PWHL New York,2023-2024,23,0,3,3,0.13,4,-3
+Jessica Digirolamo (D),PWHL Boston,2023-2024,24,0,3,3,0.13,8,-7
+Mariah Keopple (D),PWHL Montréal,2023-2024,24,0,3,3,0.13,12,2
+Abby Cook (D),PWHL Minnesota/ PWHL Boston,2023-2024,18,2,0,2,0.11,8,3
+Samantha Cogan (F),PWHL Toronto,2023-2024,23,2,0,2,0.09,6,-6
+Alexa Vasko (F),PWHL Toronto,2023-2024,24,2,0,2,0.08,4,-2
+Akane Shiga (F),PWHL Ottawa,2023-2024,24,2,0,2,0.08,4,-1
+Kennedy Marchment (RW),PWHL Montréal,2023-2024,9,1,1,2,0.22,0,0
+Jill Saulnier (F),PWHL New York,2023-2024,18,1,1,2,0.11,10,-5
+Brittyn Fleming (LW),PWHL Minnesota,2023-2024,23,1,1,2,0.09,8,4
+Amanda Pelkey (RW),PWHL Boston,2023-2024,23,1,1,2,0.09,8,-5
+Catherine Daoust (D),PWHL Montréal,2023-2024,24,1,1,2,0.08,12,-2
+Madison Bizal (D),PWHL Montréal,2023-2024,21,0,2,2,0.1,4,1
+Mellissa Channell (D),PWHL Minnesota,2023-2024,24,0,2,2,0.08,0,1
+Kristin Della Rovere (C),PWHL Ottawa,2023-2024,9,1,0,1,0.11,0,2
+Fanni Garát-Gasparics (F),PWHL Ottawa,2023-2024,15,1,0,1,0.07,4,-1
+Brooke Bryant (F),PWHL Minnesota,2023-2024,22,1,0,1,0.05,6,1
+Kelly Babstock (F),PWHL Boston,2023-2024,4,0,1,1,0.25,2,0
+Sydney Brodt (F),PWHL Minnesota,2023-2024,7,0,1,1,0.14,2,-3
+Olivia Zafuto (D),PWHL New York,2023-2024,13,0,1,1,0.08,4,1
+Brigitte Laganière (D),PWHL Montréal,2023-2024,17,0,1,1,0.06,0,1
+Savannah Norcross (F),PWHL New York,2023-2024,20,0,1,1,0.05,2,2
+Olivia Knowles (D),PWHL Toronto,2023-2024,20,0,1,1,0.05,6,7
+Kaitlin Willoughby (C/RW),PWHL Toronto,2023-2024,23,0,1,1,0.04,2,-3
+Madison Packer (F),PWHL New York,2023-2024,23,0,1,1,0.04,4,-2
+Clair DeGeorge (F),PWHL Minnesota,2023-2024,23,0,1,1,0.04,6,-4
+Shiann Darkangelo (LW),PWHL Boston/ PWHL Ottawa,2023-2024,24,0,1,1,0.04,4,-6
+Lauriane Rougeau (D),PWHL Toronto,2023-2024,24,0,1,1,0.04,4,4
+Victoria Howran (D),PWHL Ottawa,2023-2024,1,0,0,0,0,0,-1
+Carley Olivier (D),PWHL New York,2023-2024,1,0,0,0,0,0,0
+Malia Schneider (F),PWHL Ottawa,2023-2024,2,0,0,0,0,0,0
+Alexa Gruschow (F),PWHL New York,2023-2024,4,0,0,0,0,4,-3
+Jess Jones (F),PWHL Toronto,2023-2024,5,0,0,0,0,0,0
+Dominika Lásková (D),PWHL Montréal,2023-2024,7,0,0,0,0,8,0
+Alex Poznikoff (F),PWHL Montréal,2023-2024,8,0,0,0,0,0,0
+Samantha Davis (F),PWHL Ottawa,2023-2024,9,0,0,0,0,0,0
+Samantha Isbell (D/F),PWHL Boston/ PWHL Ottawa,2023-2024,10,0,0,0,0,0,1
+Maude Poulin-Labelle (D),PWHL Toronto,2023-2024,11,0,0,0,0,0,-4
+Dominique Kremer (D),PWHL Minnesota,2023-2024,12,0,0,0,0,0,-1
+Rosalie Demers (F),PWHL Ottawa,2023-2024,13,0,0,0,0,4,-1
+Emma Buckles (D),PWHL Ottawa,2023-2024,15,0,0,0,0,0,0
+Taylor Wenczkowski (F),PWHL Boston,2023-2024,16,0,0,0,0,2,1
+Johanna Fällman (D),PWHL New York,2023-2024,21,0,0,0,0,2,-6
+Taylor Baker (D),PWHL New York,2023-2024,22,0,0,0,0,6,-1
+Emma Greco (D),PWHL Minnesota,2023-2024,22,0,0,0,0,10,8

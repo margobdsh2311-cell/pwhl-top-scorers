@@ -1,0 +1,141 @@
+player,team,season,games_played,goals,assists,points,points_per_game,penalty_minutes,plus_minus
+Hilary Knight (RW),Boston Fleet,2024-2025,30,15,14,29,0.97,12,0
+Sarah Fillier (F),New York Sirens,2024-2025,30,13,16,29,0.97,35,10
+Daryl Watts (LW),Toronto Sceptres,2024-2025,30,12,15,27,0.9,12,-2
+Marie-Philip Poulin (C),Montréal Victoire,2024-2025,30,19,7,26,0.87,21,17
+Kendall Coyne Schofield (LW),Minnesota Frost,2024-2025,30,12,12,24,0.8,4,12
+Hannah Miller (F),Toronto Sceptres,2024-2025,29,10,14,24,0.83,8,14
+Jessie Eldridge (F),New York Sirens,2024-2025,30,9,15,24,0.8,18,0
+Tereza Vanišová (F),Ottawa Charge,2024-2025,30,15,7,22,0.73,38,-2
+Laura Stacey (F),Montréal Victoire,2024-2025,27,11,11,22,0.81,6,12
+Taylor Fox (C),Minnesota Frost,2024-2025,29,8,14,22,0.76,6,1
+Sophie Jaques (D),Minnesota Frost,2024-2025,25,7,15,22,0.88,10,12
+Renata Fast (D),Toronto Sceptres,2024-2025,30,6,16,22,0.73,36,0
+Alex Carpenter (C),New York Sirens,2024-2025,26,11,9,20,0.77,0,5
+Emily Clark (C),Ottawa Charge,2024-2025,30,9,10,19,0.63,10,1
+Michela Cava (C),Minnesota Frost,2024-2025,30,9,10,19,0.63,10,11
+Alina Müller (C),Boston Fleet,2024-2025,26,7,12,19,0.73,8,1
+Susanna Tapani (C/W),Boston Fleet,2024-2025,30,11,7,18,0.6,10,-4
+Jesse Compher (F),Toronto Sceptres,2024-2025,30,9,9,18,0.6,10,2
+Jennifer Gardiner (F),Montréal Victoire,2024-2025,30,5,13,18,0.6,2,10
+Claire Thompson (D),Minnesota Frost,2024-2025,30,4,14,18,0.6,8,1
+Shiann Darkangelo (LW),Ottawa Charge,2024-2025,29,8,9,17,0.59,12,6
+Abby Roque (F),New York Sirens,2024-2025,30,6,11,17,0.57,6,-8
+Ella Shelton (D),New York Sirens,2024-2025,24,8,8,16,0.67,12,-1
+Gabbie Hughes (F),Ottawa Charge,2024-2025,29,5,11,16,0.55,16,-2
+Britta Curl (C),Minnesota Frost,2024-2025,28,9,6,15,0.54,24,3
+Brooke McQuigge (F),Minnesota Frost,2024-2025,29,8,7,15,0.52,25,2
+Brianne Jenner (C),Ottawa Charge,2024-2025,28,7,8,15,0.54,8,-1
+Sarah Nurse (F),Toronto Sceptres,2024-2025,21,6,8,14,0.67,8,-10
+Abigail Boreen (F),Montréal Victoire,2024-2025,30,6,8,14,0.47,12,-9
+Jincy Roese (D),Ottawa Charge,2024-2025,27,3,11,14,0.52,14,-9
+Megan Keller (D),Boston Fleet,2024-2025,30,5,8,13,0.43,18,-5
+Cayla Barnes (D),Montréal Victoire,2024-2025,30,2,11,13,0.43,12,-1
+Erin Ambrose (D),Montréal Victoire,2024-2025,28,0,13,13,0.46,4,10
+Hannah Bilka (F),Boston Fleet,2024-2025,16,5,6,11,0.69,6,-4
+Blayre Turnbull (F),Toronto Sceptres,2024-2025,30,5,6,11,0.37,18,1
+Kelly Pannek (F),Minnesota Frost,2024-2025,30,3,8,11,0.37,12,3
+Hannah Brandt (C),Boston Fleet,2024-2025,30,3,8,11,0.37,14,5
+Ronja Savolainen (D),Ottawa Charge,2024-2025,28,2,9,11,0.39,18,11
+Grace Zumwinkle (F),Minnesota Frost,2024-2025,22,4,6,10,0.45,0,-7
+Julia Gosling (F),Toronto Sceptres,2024-2025,30,4,6,10,0.33,6,3
+Jamie Lee Rattray (F),Boston Fleet,2024-2025,30,4,6,10,0.33,8,1
+Dominique Petrie (F),Minnesota Frost,2024-2025,18,3,7,10,0.56,4,2
+Micah Zandee-Hart (D),New York Sirens,2024-2025,30,1,9,10,0.33,16,-5
+Aneta Tejralová (D),Ottawa Charge,2024-2025,30,1,9,10,0.33,18,4
+Catherine Dubois (F),Montréal Victoire,2024-2025,24,6,3,9,0.38,27,-1
+Denisa Křížová (F),Minnesota Frost,2024-2025,30,4,5,9,0.3,12,6
+Emma Maltais (F),Toronto Sceptres,2024-2025,30,4,5,9,0.3,14,-5
+Claire Dalton (C/RW),Montréal Victoire,2024-2025,30,3,6,9,0.3,4,2
+Lee Stecklein (D),Minnesota Frost,2024-2025,30,3,6,9,0.3,6,-2
+Shay Maloney (F),Boston Fleet,2024-2025,30,3,6,9,0.3,8,1
+Anna Wilgren (D),Montréal Victoire,2024-2025,30,3,6,9,0.3,8,7
+Kati Tabin (D),Montréal Victoire,2024-2025,28,4,4,8,0.29,23,3
+Mannon McMahon (F),Ottawa Charge,2024-2025,30,4,4,8,0.27,6,2
+Paetyn Levis (F),New York Sirens,2024-2025,30,4,4,8,0.27,10,0
+Sidney Morin (D),Boston Fleet,2024-2025,30,3,5,8,0.27,10,0
+Mikyla Grant-Mentis (F),Montréal Victoire,2024-2025,30,3,5,8,0.27,18,4
+Danielle Serdachny (F),Ottawa Charge,2024-2025,30,2,6,8,0.27,18,-6
+Kateřina Mrázová (F/C),Ottawa Charge,2024-2025,14,3,4,7,0.5,6,-4
+Kali Flanagan (D),Toronto Sceptres,2024-2025,30,3,4,7,0.23,6,-4
+Izzy Daniel (F),Toronto Sceptres,2024-2025,30,2,5,7,0.23,8,-5
+Jaime Bourbonnais (D),New York Sirens,2024-2025,30,2,5,7,0.23,16,-4
+Mellissa Channell (D),Minnesota Frost,2024-2025,29,1,6,7,0.24,2,4
+Jocelyne Larocque (D),Toronto Sceptres/ Ottawa Charge,2024-2025,30,0,7,7,0.23,12,-2
+Jade Downie-Landry (F),New York Sirens,2024-2025,30,4,2,6,0.2,33,-2
+Ashton Bell (D),Ottawa Charge,2024-2025,27,3,3,6,0.22,0,1
+Maureen Murphy (F),Montréal Victoire,2024-2025,28,3,3,6,0.21,10,-5
+Lina Ljungblom (C),Montréal Victoire,2024-2025,29,3,3,6,0.21,8,-3
+Maja Nylén Persson (D),New York Sirens,2024-2025,23,2,4,6,0.26,2,-1
+Liz Schepers (C/LW),Minnesota Frost,2024-2025,27,2,4,6,0.22,0,-1
+Lexie Adzija (F),Boston Fleet,2024-2025,29,2,4,6,0.21,6,-5
+Claire Butorac (F),Minnesota Frost,2024-2025,29,2,4,6,0.21,8,0
+Amanda Boulier (D),Montréal Victoire,2024-2025,25,1,5,6,0.24,4,0
+Elle Hartje (C),New York Sirens,2024-2025,27,0,6,6,0.22,6,-9
+Savannah Harmon (D),Ottawa Charge/ Toronto Sceptres,2024-2025,30,0,6,6,0.2,2,-2
+Natalie Spooner (F),Toronto Sceptres,2024-2025,14,3,2,5,0.36,2,-1
+Amanda Pelkey (RW),Boston Fleet,2024-2025,25,3,2,5,0.2,10,-3
+Theresa Schafzahl (F),Boston Fleet,2024-2025,30,3,2,5,0.17,6,1
+Jill Saulnier (F),New York Sirens/Boston Fleet,2024-2025,24,2,3,5,0.21,8,-3
+Victoria Bach (F),Toronto Sceptres/ Ottawa Charge,2024-2025,30,2,3,5,0.17,6,2
+Stephanie Markowski (D),Ottawa Charge,2024-2025,28,1,4,5,0.18,10,2
+Jessica Digirolamo (D),Boston Fleet,2024-2025,30,1,4,5,0.17,12,8
+Allyson Simpson (D),New York Sirens,2024-2025,30,1,4,5,0.17,12,-11
+Kristin O'Neill (F),Montréal Victoire,2024-2025,30,1,4,5,0.17,24,-12
+Sophie Shirley (F),Boston Fleet,2024-2025,28,0,5,5,0.18,29,1
+Mariah Keopple (D),Montréal Victoire,2024-2025,29,3,1,4,0.14,14,1
+Emma Woods (F),Toronto Sceptres,2024-2025,30,3,1,4,0.13,14,2
+Alexa Vasko (F),Ottawa Charge,2024-2025,24,2,2,4,0.17,8,7
+Chloé Aurard-Bushee (LW),New York Sirens,2024-2025,27,2,2,4,0.15,2,-3
+Élizabeth Giguère (F),New York Sirens,2024-2025,29,2,2,4,0.14,4,-5
+Alexandra Labelle (F),Montréal Victoire,2024-2025,19,1,3,4,0.21,2,4
+Brooke Bryant (F),Minnesota Frost,2024-2025,26,1,3,4,0.15,6,-1
+Gabby Rosenthal (F),New York Sirens,2024-2025,29,1,3,4,0.14,8,-2
+Brooke Hobson (D),New York Sirens,2024-2025,29,1,3,4,0.14,10,-7
+Emily Brown (D),Boston Fleet,2024-2025,29,1,3,4,0.14,16,3
+Loren Gabel (F),Boston Fleet,2024-2025,20,2,1,3,0.15,4,-1
+Taylor Girard (F),Boston Fleet/ New York Sirens,2024-2025,23,1,2,3,0.13,16,-1
+Hayley Scamurra (F),Ottawa Charge/Toronto Sceptres,2024-2025,25,1,2,3,0.12,10,-2
+Rebecca Leslie (F),Ottawa Charge,2024-2025,27,1,2,3,0.11,4,-6
+Sydney Bard (D),Boston Fleet,2024-2025,27,1,2,3,0.11,14,-5
+Lauren Bernard (D),Toronto Sceptres/New York Sirens,2024-2025,23,0,3,3,0.13,2,-2
+Zoe Boyd (D),Ottawa Charge,2024-2025,23,0,3,3,0.13,25,2
+Anna Kjellbin (D),Montréal Victoire/ Toronto Sceptres,2024-2025,25,0,3,3,0.12,4,-6
+Mae Batherson (D),Minnesota Frost,2024-2025,25,0,3,3,0.12,6,13
+Emma Greco (D),Boston Fleet,2024-2025,28,0,3,3,0.11,8,3
+Daniela Pejšová (D),Boston Fleet,2024-2025,28,0,3,3,0.11,8,-1
+Dara Greig (F),Montréal Victoire,2024-2025,29,0,3,3,0.1,16,-2
+Maggie Connors (F),Toronto Sceptres,2024-2025,30,2,0,2,0.07,6,-8
+Taylor House (F),Ottawa Charge,2024-2025,15,1,1,2,0.13,2,-3
+Natalie Snodgrass (F),Ottawa Charge,2024-2025,21,1,1,2,0.1,2,-2
+Katelyn Knoll (F),Minnesota Frost,2024-2025,21,1,1,2,0.1,6,-2
+Maggie Flaherty (D),Minnesota Frost,2024-2025,22,1,1,2,0.09,12,-5
+Anna Meixner (LW),Ottawa Charge,2024-2025,28,1,1,2,0.07,6,-5
+Klára Hymlárová (F),Minnesota Frost,2024-2025,29,1,1,2,0.07,4,-1
+Noora Tulus (C/RW),New York Sirens,2024-2025,30,1,1,2,0.07,6,-12
+Allie Munroe (D),Toronto Sceptres,2024-2025,30,1,1,2,0.07,8,-2
+Jillian Dempsey (F),Boston Fleet,2024-2025,9,0,2,2,0.22,0,3
+Laura Kluge (RW),Toronto Sceptres,2024-2025,13,0,2,2,0.15,2,0
+Natalie Buchbinder (D),Minnesota Frost,2024-2025,19,0,2,2,0.11,2,-2
+Rylind MacKinnon (D),Toronto Sceptres,2024-2025,22,0,2,2,0.09,27,-1
+Clair DeGeorge (F),Montréal Victoire,2024-2025,26,0,2,2,0.08,4,4
+Jessica Kondas (D),Toronto Sceptres,2024-2025,1,1,0,1,1,0,1
+Emmy Fecteau (C),New York Sirens,2024-2025,30,1,0,1,0.03,6,-10
+Megan Carter (D),Toronto Sceptres,2024-2025,19,0,1,1,0.05,10,2
+Kaitlin Willoughby (C/RW),Toronto Sceptres/ Montréal Victoire,2024-2025,27,0,1,1,0.04,0,-4
+Samantha Cogan (F),Toronto Sceptres,2024-2025,0,0,0,0,0,0,0
+Catherine Daoust (D),Montréal Victoire,2024-2025,1,0,0,0,0,0,0
+Jessica Adolfsson (D),Ottawa Charge,2024-2025,1,0,0,0,0,0,0
+Charlotte Akervik (D),Minnesota Frost,2024-2025,2,0,0,0,0,0,-1
+Hadley Hartmetz (D),Boston Fleet,2024-2025,2,0,0,0,0,0,0
+Taylor Baker (D),New York Sirens,2024-2025,3,0,0,0,0,0,-1
+Anneke Rankila (F),Toronto Sceptres,2024-2025,3,0,0,0,0,0,-1
+Gabrielle David (F),Montréal Victoire,2024-2025,3,0,0,0,0,0,-1
+Kelly-Ann Nadeau (D),Montréal Victoire,2024-2025,4,0,0,0,0,0,-1
+Samantha Isbell (D/F),Ottawa Charge,2024-2025,4,0,0,0,0,2,-1
+Dominika Lásková (D),Montréal Victoire,2024-2025,5,0,0,0,0,2,-1
+Kaitlyn O'Donohoe (F),Minnesota Frost,2024-2025,9,0,0,0,0,0,-2
+Kelly Babstock (F),Boston Fleet,2024-2025,9,0,0,0,0,9,-1
+Kayla Vespa (F),New York Sirens,2024-2025,10,0,0,0,0,0,-2
+Olivia Knowles (D),New York Sirens,2024-2025,12,0,0,0,0,0,1
+Noemi Neubauerová (D),Toronto Sceptres,2024-2025,20,0,0,0,0,4,-5
