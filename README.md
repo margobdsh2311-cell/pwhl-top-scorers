@@ -35,6 +35,7 @@ I can't decide on my favourite player (who needs to be top-performing). I am doi
 ## Limitations
 - 2023-24 had 24 games and later seasons had 30, so totals aren't directly comparable; points per game helps
 - Traded players aren't counted toward either team in team comparisons
+- F (Forward) and defence (D) should be evaluated separately for fair comparisons, especially when making a decision as a coach or as a sponsor
 - Data copied by hand, so small copying errors are possible
 
 ## What I learned / next steps
