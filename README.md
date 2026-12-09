@@ -30,7 +30,7 @@ I can't decide on my favourite player (who needs to be top-performing). I am doi
 - **Most points across all three seasons:** Marie-Philip Poulin, 67 points
 - **Most productive (min. 15 games):** Natalie Spooner, 1.13 points per game in 2023-24
 - **A different leader every season:** Spooner (2023-24, 27 pts), Hilary Knight and Sarah Fillier tied (2024-25, 29 pts), Pannek (2025-26, 33 pts)
-- **Forwards vs defence:** forwards averaged 4.25 goals per season vs 1.58 for defenders
+- **Forwards vs defence:** forwards averaged 4.25 goals per season vs 1.58 for defenders (2.7 times)
 
 ## Limitations
 - 2023-24 had 24 games and later seasons had 30, so totals aren't directly comparable; points per game helps
